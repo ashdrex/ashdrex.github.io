@@ -11,5 +11,11 @@
 - locale: es
   flag: /static/assets/img/flags/Spain.png
 
+- locale: de
+  flag: /static/assets/img/flags/Germany.png
+
+- locale: pt
+  flag: /static/assets/img/flags/Portugal.png
+
 - locale: zh
   flag: /static/assets/img/flags/China.png

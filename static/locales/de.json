@@ -1,0 +1,75 @@
+{
+  "website": {
+    "title": "Dr. Elina Takola"
+  },
+  "nav": {
+    "home": "Startseite",
+    "about_me": "Über mich",
+    "skills": "Auszeichnungen",
+    "projects": "Projekte",
+    "career": "Beruflicher Werdegang",
+    "blog": "Lebenslauf",
+    "link": "Kontakt"
+  },
+  "about_me": {
+    "about_me": "Über mich",
+    "des": "Ich bin eine griechische Ökologin und Metaanalytikerin am Helmholtz-Zentrum für Umweltforschung – UFZ in Leipzig. Meine Forschung beschäftigt sich mit der Habitatnutzung von Tieren, Landschaftsökologie und Evidenzsynthese, um Biodiversität und Naturschutz besser zu verstehen."
+  },
+  "skills": {
+    "my_skills": "Auszeichnungen"
+  },
+  "projects": {
+    "my_projects": "Meine Projekte",
+    "ecologicalnicheevidencesynthesis": "Evidenzsynthese zu ökologischen Nischen und klimabedingten Biodiversitätsmustern.",
+    "individualised_niches": "Analyse individueller Nischenvariation und Habitatwahl entlang ökologischer Gradienten.",
+    "noveltyat2ndglance": "Metaanalytische Bewertung von Neuigkeits- und Verhaltensforschung in der Tierökologie.",
+    "surrounding_landscapes": "Räumliche Analyse von Landschaften und ökologischen Prozessen über verschiedene Maßstäbe hinweg.",
+    "jalpc": "Dieses Projekt ist mein eigenes.",
+    "cpython": "Dies ist das GitHub-Projekt einer anderen Person.",
+    "familycode": "Dies ist ein weiteres Projekt."
+  },
+  "career": {
+    "my_career": "Meine Erfahrung",
+    "group_leader": "Gruppenleitung",
+    "postdoc": "Postdoktorandin",
+    "phd": "Promotion",
+    "postgraduate_studies": "Masterstudium",
+    "internship": "Praktikum",
+    "undergraduate_studies": "Bachelorstudium",
+    "teaching_experience": "Lehrerfahrung",
+    "supervision": "Betreuung",
+    "msc_theses": "Masterarbeiten",
+    "bsc_theses": "Bachelorarbeiten",
+    "ufz": "UFZ – Helmholtz-Zentrum für Umweltforschung",
+    "ufz_desc": "Forschung zu ökologischen Systemen, Metaanalysen und Evidenzsynthese zur Unterstützung des Biodiversitätsschutzes.",
+    "ufz_date": "2022–heute",
+    "ufz_job": "Wissenschaftlerin / Metaanalytikerin",
+    "research": "Universität / Forschungszentrum",
+    "research_desc": "Forschung zu Habitatnutzung, Landnutzung und ökologischer Synthese mit Schwerpunkt auf Dateninterpretation und Evidenzsynthese.",
+    "research_date": "2018–2022",
+    "research_job": "Wissenschaftlerin / Masterstudentin",
+    "nextcode": "Nextcode",
+    "nextcode_des": "Entwicklung von Websites und Datenpipelines für Projekte zur genetischen Analyse.",
+    "nextcode_date": "Apr. 2016",
+    "nextcode_job": "Python-Entwicklerin",
+    "netease": "Netease Game",
+    "netease_des": "Arbeit an serverseitigen Systemen und der Automatisierung von Abläufen für die Spieleinfrastruktur.",
+    "netease_date": "Juni 2015",
+    "netease_job": "DevOps",
+    "ucloud": "Ucloud",
+    "ucloud_des": "Verwaltung von Servern und Entwicklung shellbasierter Automatisierungssysteme für große Infrastrukturen.",
+    "ucloud_date": "Sept. 2013",
+    "ucloud_job": "DevOps",
+    "college": "Abschluss",
+    "college_des": "Nach meinem Abschluss im Jahr 2013 begann ich meine berufliche Laufbahn in der Technologiebranche.",
+    "college_date": "Juli 2013",
+    "college_job": "Studentin"
+  },
+  "blog": {
+    "my_blog": "Lebenslauf ansehen (auf Englisch)"
+  },
+  "link": {
+    "link": "Kontakt",
+    "view": "Aufrufe"
+  }
+}
