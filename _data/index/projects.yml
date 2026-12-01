@@ -2,37 +2,67 @@
 # If you don't have language feature(language.yml is empty), ignore "i18n" items
 # Suggest projects' img be located at '/static/assets/img/landing', and edit following img items.
 
-- name: Philly Crash Data
-  i18n: Philly Crash Data
-  gh_user: ashdrex
-  repo: PhillyCrashData
-  img: /static/assets/img/landing/pandas.png
-  desc: Public Philadelphia traffic incident records were used to create this visualization.
+# projects section data
 
-- name: CS Retention Project
-  i18n: CS Retention Project
-  gh_user: ashdrex
-  repo: CS_Retention
-  img: /static/assets/img/landing/umaine.jpg
-  desc: Cleaned and sorted collected data on Computer Science majors at the University of Maine. Data was then analyzed and turned into visualizations to better understand where student retention would drop. (Repo is currently private while under development.)
- 
-- name: Star Dasher
-  i18n: Star Dasher
-  gh_user: ashdrex
-  repo: star-dasher
-  img: /static/assets/img/landing/stardasher.png
-  desc: This 2D side-scrolling game is created with Pygame and Photoshop.
+- name: Individualised niche definition
+  i18n:
+  gh_user:
+  repo:
+  img: /static/assets/img/projects/nichebound.png
+  url: https://doi.org/10.1007/s10539-022-09849-y
+  desc: >-
+    This conceptual project extends Hutchinson's ecological niche
+    framework to individuals. It defines the individualised niche
+    as the range of environmental conditions under which an
+    individual has an expected lifetime reproductive success
+    of at least one surviving offspring. The framework addresses
+    individual uniqueness, temporal dynamics, niche
+    dimensionality and boundaries defined by reproductive success.
 
-- name: PG Bot
-  i18n: PG Bot
-  gh_user: kodyVS
-  repo: Discord-Bot-Development
-  img: /static/assets/img/landing/pgbot_dark.png
-  desc: A Discord bot created in collaboration with and for a small programming Discord server. Features include a Pomodoro timer, timezone logging, coding leaderboard, file storage and more. Currently still in development.
+- name: Individualised niche workflow
+  i18n:
+  gh_user:
+  repo:
+  img: /static/assets/img/projects/indivnicheworkfl.png
+  url: https://ibe.pensoft.net/article/203247/
+  desc: >-
+    This project develops a framework for quantifying individualised
+    ecological niches using animal movement data. It combines resource
+    selection functions with multidimensional niche hypervolumes to
+    measure niche breadth, overlap and individual specialisation.
+    Implemented in R and demonstrated using northern lapwing tracking
+    data, the framework can be applied to other mobile species.
 
-# - name: PG Bot
-#   i18n: google
-#   gh_user: kodyVS
-#   url: https://google.com
-#   img: /static/assets/img/landing/pgbot_dark.png
-#   desc: test test
+- name: My PhD Thesis
+  i18n:
+  gh_user:
+  repo:
+  img: /static/assets/img/projects/FSU.png
+  url: https://www.researchgate.net/publication/361763446_PhD_Thesis_-_Scaling_down_the_ecological_niche_from_populations_to_individuals_an_evidence_synthesis_approach
+  desc: >-
+    I defended my PhD in November 2022. The title was <em>Scaling down 
+    the ecological niche from populations to individuals; an evidence 
+    synthesis approach</em>. I graduated with <em>suma cum laude</em> 
+    from Friedrich-Schiller University of Jena (Germany)!
+
+
+- name: Animal Personalities
+  i18n:
+  gh_user:
+  repo:
+  img: /static/assets/img/projects/novelobject.png
+  url: https://www.sciencedirect.com/science/article/pii/S0003347221002438
+  desc: >-
+    This project investigates whether novel-object tests reliably measure 
+    consistent individual differences in animal behaviour. Through a meta-analysis 
+    of 115 studies across 70 species, we found that behavioural responses were 
+    generally repeatable, but varied considerably across studies and testing 
+    conditions. Our findings highlight both the usefulness and limitations 
+    of novel-object tests for studying animal personality.
+
+- name: Coming soon
+  i18n: comingsoon
+  gh_user:
+  repo:
+  img:
+  desc:

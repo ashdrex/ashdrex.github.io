@@ -1,5 +1,5 @@
 <div class="container" id="i18_career">
-    <div class="row">
+    <div class="row m-b-lg">
         <div class="col-lg-12 text-center">
             <div class="navy-line"></div>
             <h1><span data-i18n="career.my_career">My Experience</span></h1>
@@ -7,21 +7,75 @@
     </div>
     <div class="row features-block">
         <div class="col-lg-12">
-            <div id="vertical-timeline" class="vertical-container light-timeline center-orientation">
-            {% for career in site.data.index.careers %}
-            {% assign loopindex = forloop.index | modulo: 2 %}
-                <div class="vertical-timeline-block">
-                    <div class="vertical-timeline-icon {% if career.present ==  true %} white-bg {% else %} navy-bg {% endif %} wow rotateIn">
-                        <i class="fa {{ career.icon }}"></i>
+            <div class="experience-accordion" style="max-width: 900px; margin: 0 auto;">
+                <details class="experience-item" style="margin-bottom: 15px; padding: 18px 22px; background: #fff; border: 1px solid #e7eaec; border-radius: 8px; text-align: left;">
+                    <summary style="cursor: pointer; font-size: 20px; font-weight: 600; color: #C65B00;"><span data-i18n="career.group_leader">Group leader</span></summary>
+                    <div style="padding-top: 12px; line-height: 1.7;">
+                        <p><strong>2024–present</strong> · Group leader, BIOECOS group, Department of Computational Landscape Ecology, Helmholtz Centre for Environmental Research – UFZ, Leipzig, Germany.</p>
                     </div>
-                    <div class="vertical-timeline-content wow {% if loopindex == 1 %} rotateInUpRight {% else %} rotateInUpLeft {% endif %}">
-                        <h2><span class="navy" data-i18n="career.{{ career.name.i18n }}">{{ career.name.detail }}</span></h2>
-                        <p><span data-i18n="career.{{ career.desc.i18n }}">{{ career.desc.detail }} </span></p>
-                        <span class="vertical-date"><span data-i18n="career.{{ career.date.i18n }}"> {{ career.date.detail }} </span>
-                        <br/> <small><span data-i18n="career.{{ career.job.i18n }}">{{ career.job.detail }}</span></small> </span>
+                </details>
+                <details class="experience-item" style="margin-bottom: 15px; padding: 18px 22px; background: #fff; border: 1px solid #e7eaec; border-radius: 8px; text-align: left;">
+                    <summary style="cursor: pointer; font-size: 20px; font-weight: 600; color: #C65B00;"><span data-i18n="career.postdoc">Postdoc</span></summary>
+                    <div style="padding-top: 12px; line-height: 1.7;">
+                        <p><strong>2022–2024</strong> · Postdoctoral researcher, Department of Computational Landscape Ecology (BIOECOS research group), Helmholtz Centre for Environmental Research – UFZ, Leipzig, Germany.</p>
                     </div>
-                </div>
-            {% endfor %}
+                </details>
+                <details class="experience-item" style="margin-bottom: 15px; padding: 18px 22px; background: #fff; border: 1px solid #e7eaec; border-radius: 8px; text-align: left;">
+                    <summary style="cursor: pointer; font-size: 20px; font-weight: 600; color: #C65B00;"><span data-i18n="career.phd">PhD</span></summary>
+                    <div style="padding-top: 12px; line-height: 1.7;">
+                        <p><strong>2018–2022</strong> · PhD, Friedrich Schiller University Jena, Germany. Supervisor: Prof. Holger Schielzeth. Funded by the German Research Foundation (DFG).</p>
+                        <p>Thesis: <em>“Scaling down the ecological niche from populations to individuals: an evidence synthesis approach.”</em> Research focused on evidence synthesis and scaling ecological niches from populations to individuals.</p>
+                    </div>
+                </details>
+                <details class="experience-item" style="margin-bottom: 15px; padding: 18px 22px; background: #fff; border: 1px solid #e7eaec; border-radius: 8px; text-align: left;">
+                    <summary style="cursor: pointer; font-size: 20px; font-weight: 600; color: #C65B00;"><span data-i18n="career.postgraduate_studies">Postgraduate studies</span></summary>
+                    <div style="padding-top: 12px; line-height: 1.7;">
+                        <p><strong>2016–2018</strong> · MSc, Faculty of Forestry and Natural Environment, Aristotle University of Thessaloniki, Greece.</p>
+                        <p>Thesis: <em>“Herpetofauna-habitat relationships in the suburban forest of Thessaloniki.”</em> Supervisor: Prof. Dimitrios Bakaloudis.</p>
+                    </div>
+                </details>
+                <details class="experience-item" style="margin-bottom: 15px; padding: 18px 22px; background: #fff; border: 1px solid #e7eaec; border-radius: 8px; text-align: left;">
+                    <summary style="cursor: pointer; font-size: 20px; font-weight: 600; color: #C65B00;"><span data-i18n="career.internship">Internship</span></summary>
+                    <div style="padding-top: 12px; line-height: 1.7;">
+                        <p><strong>2018</strong> · Erasmus Placement, University of Glasgow, UK.</p>
+                    </div>
+                </details>
+                <details class="experience-item" style="margin-bottom: 15px; padding: 18px 22px; background: #fff; border: 1px solid #e7eaec; border-radius: 8px; text-align: left;">
+                    <summary style="cursor: pointer; font-size: 20px; font-weight: 600; color: #C65B00;"><span data-i18n="career.undergraduate_studies">Undergraduate studies</span></summary>
+                    <div style="padding-top: 12px; line-height: 1.7;">
+                        <p><strong>2010–2016</strong> · BSc, Faculty of Forestry and Natural Environment, Aristotle University of Thessaloniki, Greece.</p>
+                        <p>Thesis: <em>“Population structure and morphometric traits of Hermann’s tortoise (<i>Testudo hermanni</i>) and spur-thighed tortoise (<i>Testudo graeca</i>) in the suburban forest of Thessaloniki.”</em> Supervisor: Prof. Dimitrios Bakaloudis.</p>
+                    </div>
+                </details>
+                <details class="experience-item" style="margin-bottom: 15px; padding: 18px 22px; background: #fff; border: 1px solid #e7eaec; border-radius: 8px; text-align: left;">
+                    <summary style="cursor: pointer; font-size: 20px; font-weight: 600; color: #C65B00;"><span data-i18n="career.teaching_experience">Teaching experience</span></summary>
+                    <div style="padding-top: 12px; line-height: 1.7;">
+                        <p><strong>June 2025</strong><br>Martin-Luther University of Halle-Wittenberg<br>PI: Prof. Claudia Fricke<br><em>“Modelling species-habitat relationships across scales for nature conservation”</em></p>
+                        <p><strong>February 2025</strong><br>National and Kapodistrian University of Athens<br>PI: Prof. Panagiotis Pafilis<br><em>“An Introduction to meta-analyses and evidence syntheses”</em> (in Greek)</p>
+                        <p><strong>February 2025</strong><br>HCMR Hellenic Centre for Marine Research<br><em>“An Introduction to meta-analyses and evidence syntheses”</em> (in Greek)</p>
+                        <p><strong>April–July 2020 and April–July 2022</strong><br>Friedrich-Schiller University of Jena · Course Assistant<br>PI: Prof. Holger Schielzeth<br><em>Einflussreiche Publikationen in der Ökologie / Classic Papers in Ecology (MEES021/E16)</em></p>
+                        <p><strong>November 2021–January 2022 and November 2022–January 2023</strong><br>Friedrich-Schiller University of Jena · Course Assistant<br>PI: Prof. Stefan Halle<br><em>Ecological Concepts 1: Current Fields of Ecological Research (E15)</em></p>
+                        <p><strong>November–December 2021</strong><br>Max Planck Institute for Evolutionary Anthropology / University of Leipzig · Practical Course Assistant<br>PI: Prof. Anja Widdig<br><em>Module 11-BIO-0804: Primate Behavioral Ecology</em></p>
+                        <p><strong>October 2021 and October 2022</strong><br>Friedrich-Schiller University of Jena · Course Assistant<br>PI: Prof. Holger Schielzeth<br><em>Praktikum Evolutionsbiologie (BB006)</em><br>Prof. Schielzeth received the University of Jena 2022 Teaching Award (Lehrpreis) for this course.</p>
+                        <p><strong>November 2020</strong><br>Friedrich-Schiller University of Jena, Graduate Academy (Qualification Programme)<br><em>Meta-analysis course</em></p>
+                    </div>
+                </details>
+
+                <h2 style="margin: 42px 0 24px; text-align: center;"><span data-i18n="career.supervision">Supervision</span></h2>
+                <details class="experience-item" style="margin-bottom: 15px; padding: 18px 22px; background: #fff; border: 1px solid #e7eaec; border-radius: 8px; text-align: left;">
+                    <summary style="cursor: pointer; font-size: 20px; font-weight: 600; color: #C65B00;"><span data-i18n="career.msc_theses">MSc theses</span></summary>
+                    <div style="padding-top: 12px; line-height: 1.7;">
+                        <p>Esguerra, J. (2025). <em>Habitat selection of northern lapwing (<i>Vanellus vanellus</i>) during breeding season in Europe.</em> [MSc thesis, Hochschule für Technik Stuttgart]. <a href="https://opus.bsz-bw.de/hft/frontdoor/deliver/index/docId/988/file/EsguerraJohanna_ThesisMasterWS2425.pdf" target="_blank" rel="noopener noreferrer">Thesis</a></p>
+                        <p>Ferdous, J. (2025). <em>Individual-Based Modelling Application for Intraspecific Variation in Habitat Selection of White Storks (<i>Ciconia ciconia</i>) in Central Europe.</em> [MSc thesis, TU Dresden]. <a href="https://tud.qucosa.de/landing-page/?tx_dlf[id]=https%3A%2F%2Ftud.qucosa.de%2Fapi%2Fqucosa%253A102227%2Fmets" target="_blank" rel="noopener noreferrer">Thesis</a></p>
+                        <p>Resch, L. (2026). <em>Insect abundance trends analysis using multi-variate analyses.</em> [MSc thesis, University of Leipzig].</p>
+                    </div>
+                </details>
+                <details class="experience-item" style="margin-bottom: 15px; padding: 18px 22px; background: #fff; border: 1px solid #e7eaec; border-radius: 8px; text-align: left;">
+                    <summary style="cursor: pointer; font-size: 20px; font-weight: 600; color: #C65B00;"><span data-i18n="career.bsc_theses">BSc theses</span></summary>
+                    <div style="padding-top: 12px; line-height: 1.7;">
+                        <p>Dittmann, J. (2026). <em>Temporal trends of herpetofauna IUCN status.</em> [BSc thesis, University of Leipzig].</p>
+                    </div>
+                </details>
             </div>
         </div>
     </div>

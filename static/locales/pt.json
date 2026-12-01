@@ -1,0 +1,75 @@
+{
+  "website": {
+    "title": "Dr. Elina Takola"
+  },
+  "nav": {
+    "home": "Início",
+    "about_me": "Sobre mim",
+    "skills": "Prémios",
+    "projects": "Projetos",
+    "career": "Carreira",
+    "blog": "Currículo",
+    "link": "Contacto"
+  },
+  "about_me": {
+    "about_me": "Sobre mim",
+    "des": "Sou uma ecóloga grega e meta-analista no Helmholtz Centre for Environmental Research – UFZ, em Leipzig. A minha investigação centra-se na utilização de habitats por animais, na ecologia da paisagem e na síntese de evidências para apoiar a compreensão e a conservação da biodiversidade."
+  },
+  "skills": {
+    "my_skills": "Prémios"
+  },
+  "projects": {
+    "my_projects": "Os meus projetos",
+    "ecologicalnicheevidencesynthesis": "Síntese de evidências sobre nichos ecológicos e padrões de biodiversidade associados ao clima.",
+    "individualised_niches": "Análise da variação individual dos nichos e da seleção de habitats ao longo de gradientes ecológicos.",
+    "noveltyat2ndglance": "Avaliação meta-analítica da investigação sobre novidade e comportamento em ecologia animal.",
+    "surrounding_landscapes": "Análise espacial de paisagens e processos ecológicos em diferentes escalas.",
+    "jalpc": "Este é o meu projeto.",
+    "cpython": "Este é o projeto GitHub de outra pessoa.",
+    "familycode": "Este é outro projeto."
+  },
+  "career": {
+    "my_career": "A minha experiência",
+    "group_leader": "Líder de grupo",
+    "postdoc": "Investigadora pós-doutoral",
+    "phd": "Doutoramento",
+    "postgraduate_studies": "Estudos de pós-graduação",
+    "internship": "Estágio",
+    "undergraduate_studies": "Estudos de licenciatura",
+    "teaching_experience": "Experiência de ensino",
+    "supervision": "Orientação",
+    "msc_theses": "Dissertações de mestrado",
+    "bsc_theses": "Dissertações de licenciatura",
+    "ufz": "UFZ – Helmholtz Centre for Environmental Research",
+    "ufz_desc": "Investigação sobre sistemas ecológicos, meta-análise e síntese de evidências para apoiar a conservação da biodiversidade.",
+    "ufz_date": "2022–presente",
+    "ufz_job": "Investigadora / Meta-analista",
+    "research": "Universidade / Centro de investigação",
+    "research_desc": "Investigação sobre utilização de habitats, uso do solo e síntese ecológica, com ênfase na interpretação e síntese de dados.",
+    "research_date": "2018–2022",
+    "research_job": "Investigadora / Pós-graduanda",
+    "nextcode": "Nextcode",
+    "nextcode_des": "Desenvolvimento de websites e pipelines de dados para projetos de análise genética.",
+    "nextcode_date": "Abr. 2016",
+    "nextcode_job": "Programadora Python",
+    "netease": "Netease Game",
+    "netease_des": "Trabalho em sistemas do lado do servidor e automatização de operações para infraestrutura de jogos.",
+    "netease_date": "Jun. 2015",
+    "netease_job": "DevOps",
+    "ucloud": "Ucloud",
+    "ucloud_des": "Gestão de servidores e desenvolvimento de sistemas de automatização baseados em shell para infraestruturas de grande escala.",
+    "ucloud_date": "Set. 2013",
+    "ucloud_job": "DevOps",
+    "college": "Conclusão do curso",
+    "college_des": "Concluí os estudos em 2013 e iniciei a minha carreira profissional na área da tecnologia.",
+    "college_date": "Jul. 2013",
+    "college_job": "Estudante"
+  },
+  "blog": {
+    "my_blog": "Ver currículo (em inglês)"
+  },
+  "link": {
+    "link": "Contacte-me",
+    "view": "visualizações"
+  }
+}
